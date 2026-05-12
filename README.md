@@ -140,13 +140,13 @@ Sequence(format: "r1", ...)  // Type-safe reference to r1
 
 ### Other Type-Safe Values
 
-| Type | Values | Used For |
-|------|--------|----------|
-| `Projection` | `.none`, `.equirectangular`, `.fisheye`, `.backToBackFisheye`, `.cubic` | 360° video |
-| `Stereoscopic` | `.mono`, `.sideBySide`, `.overUnder` | 3D video |
-| `FieldOrder` | `.progressive`, `.upperFirst`, `.lowerFirst` | Interlaced video |
-| `HeroEye` | `.left`, `.right` | Stereoscopic hero eye |
-| `Fcpxml.Version` | `._1_14`, `._1_13`, `._1_12`, ... | FCPXML version |
+| Type             | Values                                                                  | Used For              |
+| ---------------- | ----------------------------------------------------------------------- | --------------------- |
+| `Projection`     | `.none`, `.equirectangular`, `.fisheye`, `.backToBackFisheye`, `.cubic` | 360° video            |
+| `Stereoscopic`   | `.mono`, `.sideBySide`, `.overUnder`                                    | 3D video              |
+| `FieldOrder`     | `.progressive`, `.upperFirst`, `.lowerFirst`                            | Interlaced video      |
+| `HeroEye`        | `.left`, `.right`                                                       | Stereoscopic hero eye |
+| `Fcpxml.Version` | `._1_14`, `._1_13`, `._1_12`, ...                                       | FCPXML version        |
 
 ### Helper Functions
 
@@ -202,7 +202,7 @@ FCPXMLKit/
 ## Requirements
 
 - Swift 5.9+
-- macOS / Linux
+- macOS
 
 ## License
 
